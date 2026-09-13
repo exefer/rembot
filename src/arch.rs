@@ -27,7 +27,7 @@ impl FromStr for Arch {
     fn from_str(s: &str) -> Result<Self, Self::Err> {
         Ok(match s {
             "x86_16" | "x86-16" => Self::X86_16,
-            "x86" => Self::X86,
+            "x86" | "x86_32" | "x86-32" => Self::X86,
             "x64" | "x86_64" | "x86-64" => Self::X64,
             "arm" => Self::Arm,
             "arm64" | "aarch64" => Self::Arm64,
